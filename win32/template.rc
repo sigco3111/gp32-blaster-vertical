@@ -1,0 +1,168 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+#if defined(APSTUDIO_INVOKED) || defined(_DEBUG)
+#if defined(APSTUDIO_INVOKED)
+IDI_MAIN_ICON$(_DEBUG)  ICON    DISCARDABLE     "resources\\gpicond.ico"
+#else
+IDI_MAIN_ICON           ICON    DISCARDABLE     "resources\\gpicond.ico"
+#endif
+#endif
+#if defined(APSTUDIO_INVOKED) || defined(NDEBUG)
+#if defined(APSTUDIO_INVOKED)
+IDI_MAIN_ICON$(NDEBUG)  ICON    DISCARDABLE     "resources\\gpiconr.ico"
+#else
+IDI_MAIN_ICON           ICON    DISCARDABLE     "resources\\gpiconr.ico"
+#endif
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU MENU DISCARDABLE 
+BEGIN
+    POPUP "File"
+    BEGIN
+        MENUITEM "Open Virtual SMC",            ID_SMC_OPEN
+        MENUITEM "Exit",                        ID_KILL_GAME
+    END
+    POPUP "View"
+    BEGIN
+        MENUITEM "1 x 1",                       ID_SIZE_1X1
+        MENUITEM "2 x 2",                       ID_SIZE_2X2
+    END
+    POPUP "도움말", GRAYED
+    BEGIN
+        MENUITEM "프로그램 정보",               ID_ABOUT_PROG
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUT_BOX DIALOGEX 0, 0, 252, 42
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION
+EXSTYLE WS_EX_CLIENTEDGE
+CAPTION "GP32 WindowsLayer Information"
+FONT 11, "Lucida Sans Unicode", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,195,7,50,14
+    ICON            IDI_MAIN_ICON,IDC_STATIC,13,12,16,14,SS_CENTERIMAGE
+    LTEXT           "GP32 WindowsLayer Version 0.9",IDC_STATIC,35,7,145,11,
+                    SS_CENTERIMAGE
+    LTEXT           "Copyright (C) 2001.12. GAMEPARK, Inc.",IDC_STATIC,35,20,
+                    145,11
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_ABOUT_BOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 245
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 35
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP1             BITMAP  DISCARDABLE     "resources\\gpskin.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_ERR_FAIL_OPEN_VSMC  "가상 SMC 파일을 여는데 실패했습니다."
+    IDS_RETRYCONNECT        "게임서버 연결에 실패했습니다.\r\n다시 시도하시겠습니까?"
+    IDS_SOCK_ERR_MSG        "Socket 에러가 발생했습니다.!!!"
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

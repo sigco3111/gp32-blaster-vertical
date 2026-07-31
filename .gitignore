@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+
+# Visual C++ 6 / Visual Studio (host build)
+*.opt
+*.plg
+*.ncb
+*.positions
+*.user
+*.userosscache
+*.sdf
+*.opensdf
+Debug/
+Release/
+
+# Build output
+*.obj
+*.exe
+*.pdb
+*.idb
+*.pch
+*.sbr
+*.bsc
+*.res
+*.tlog
+*.lastbuildstate
+*.ilk
+BuildLog.htm
+
+# GP32 toolchain build artifacts
+*.fxe
+*.elf
+*.gxb
+
+# Windows shortcut icons (only meaningful on author's PC)
+*.lnk
+
+# IDE / editor
+.vs/
+.vscode/
+*.swp
